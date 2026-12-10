@@ -2,8 +2,6 @@ import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() throws SQLException {
     String url = "jdbc:mysql://localhost:3306/sobi_dispecing";
     String username = "root";
